@@ -1,0 +1,14 @@
+# 1. Créez un repo GitHub
+git init
+git add . && git commit -m "v3.0 ready to deploy"
+git remote add origin https://github.com/VOTRE_USER/physpostdoc.git
+git push -u origin main
+
+# 2. Allez sur https://dashboard.render.com/blueprints
+#    → "New Blueprint Instance" → sélectionnez votre repo
+#    → Render lit render.yaml automatiquement
+#    → Cliquez "Apply"
+
+# 3. Dans ~5 min, votre app est en ligne !
+#    URL : https://physpostdoc.onrender.com
+#    ADMIN_TOKEN auto-généré (visible dans Environment)
